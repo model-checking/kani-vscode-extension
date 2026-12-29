@@ -93,7 +93,7 @@
     "@types/mocha": "^10.0.10",
     "@types/node": "26.x",
     "@types/vscode": "^1.150.0",
-    "@typescript-eslint/eslint-plugin": "^8.72.1",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
     "@typescript-eslint/parser": "^8.72.1",
     "@vscode/test-electron": "^4.0.0",
     "eslint": "^10.17.0",
